@@ -1,0 +1,81 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #101827;
+  color: #F5F1E8;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  min-height: 250px;
+  padding: 25px;
+  border-radius: 12px;
+  background-color: #25334D;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.containerNome {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.msg {
+  padding-top: 30px;
+  width: 100%;
+  text-align: center;
+  line-height: 1.6;
+  color: #F5F1E8;
+}
+
+.btn {
+  background-color: #D4A853;
+  color: #101827;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+  width: 400px;
+}
+
+.btn:hover {
+  background-color: #E8BE70;
+  transform: translateY(-2px);
+}
+
+.valorInput {
+  background-color: #34445F;
+  color: #F5F1E8;
+  border: 1px solid #526078;
+  padding: 9px;
+  border-radius: 5px;
+  outline: none;
+  width: 400px;
+}
+
+.valorInput:focus {
+  border-color: #D4A853;
+}
+
+.valorInput::placeholder {
+  color: #B9C3D2;
+}
